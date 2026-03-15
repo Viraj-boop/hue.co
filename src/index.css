@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  
+  --color-hue-bg: #F5F2ED;
+  --color-hue-ink: #1A1A1A;
+  --color-hue-accent: #B85733;
+  --color-hue-olive: #5A5A40;
+  --color-hue-sand: #E8E3D9;
+}
+
+body {
+  background-color: var(--color-hue-bg);
+  color: var(--color-hue-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-hue-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-hue-sand);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-hue-accent);
+}
